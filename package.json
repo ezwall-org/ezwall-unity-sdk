@@ -1,0 +1,31 @@
+{
+  "name": "gg.ezwall.sdk",
+  "version": "1.0.0",
+  "displayName": "Ezwall Android Offerwall SDK",
+  "description": "Lightweight Unity wrapper for the Ezwall Android Offerwall SDK (Offers, Surveys, and My account).",
+  "unity": "2021.3",
+  "keywords": [
+    "ezwall",
+    "offerwall",
+    "monetization",
+    "android",
+    "rewards",
+    "surveys"
+  ],
+  "author": {
+    "name": "Ezwall",
+    "url": "https://ezwall.org"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ezwall-org/ezwall-unity-sdk.git"
+  },
+  "license": "MIT",
+  "samples": [
+    {
+      "displayName": "Basic Offerwall Sample",
+      "description": "Minimal MonoBehaviour showing Quick launch, Secure session launch, and OnClosed balance refresh.",
+      "path": "Samples~/BasicOfferwall"
+    }
+  ]
+}
